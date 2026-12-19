@@ -19,6 +19,7 @@ Website: https://www.desamargolestari.web.id
 | K07_MargoLestari_DataMentahSebelumSesudah.pdf | Data mentah ringkas sebelum dan sesudah |
 | K07_MargoLestari_LaporanProgress.pdf | Laporan progress tugas besar |
 | K07_MargoLestari_Logbook.pdf | Logbook kelompok |
+| K07_MargoLestari_BuktiSubmission.pdf | Bukti submission artikel |
 | K07_MargoLestari_DokumenPenggunaanAI.pdf | Dokumen penggunaan kecerdasan buatan (AI) |
 | K07_MargoLestari_DokumenPenggunaanAI.docx | Dokumen penggunaan AI (sumber DOCX) |
 | Proposal/ | Proposal proyek (DOCX dan PDF) |
