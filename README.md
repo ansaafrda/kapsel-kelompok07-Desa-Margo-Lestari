@@ -17,6 +17,8 @@ Repositori dokumen pengumpulan Final Project Kapita Selekta Kelompok 07 RD, proy
 | 08-Data-Mentah-Ringkas-Sebelum-Sesudah.pdf | Data mentah ringkas sebelum dan sesudah |
 | 09-Laporan-Progress-Tugas-Besar-Kelompok-7-RD.pdf | Laporan progress tugas besar |
 | 10-Logbook-Kelompok-7-Kapita-Selekta-RD.pdf | Logbook kelompok |
+| 11-Dokumen-Penggunaan-AI-Kelompok-7-RD.pdf | Dokumen penggunaan kecerdasan buatan (AI) |
+| 11-Dokumen-Penggunaan-AI-Kelompok-7-RD.docx | Dokumen penggunaan AI (sumber DOCX) |
 | Proposal/ | Proposal proyek (DOCX dan PDF) |
 | Dokumentasi/ | Foto dan video dokumentasi kegiatan |
 
